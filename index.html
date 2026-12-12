@@ -5,70 +5,135 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BUILDPRO - Строительная компания</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
     <header class="header">
-        <div class="logo">BUILD<span>PRO</span></div>
-        <nav>
-            <a href="#service">Услуги</a>
+        <a href="#" class="logo">
+            BUILD<span>PRO.</span>
+        </a>
+        <nav class="nav">
+            <a href="#services">Услуги</a>
             <a href="#projects">Проекты</a>
             <a href="#about">О компании</a>
-            <a href="contacts">Контакты</a>
+            <a href="#contacts">Контакты</a>
         </nav>
-        <button class="header-btn">Обсудить проект</button>
+        <a href="#contacts" class="header-btn">
+            Обсудить проект <span>&#8599;</span>
+        </a>
     </header>
     <section class="hero">
         <div class="hero-content">
-            <p class="subtitle">СТРОИМ БУДУЩЕЕ</p>
-            <h1>Создаем<br>пространства<br>для жизни</h1>
-            <p>Современные решения в строительстве, архитектуре и ремонте.</p>
+            <p class="subtitle">
+                АРХИТЕКТУРА &bull; СТРОИТЕЛЬСТВО &bull; ДИЗАЙН
+            </p>
+            <div class="hero-label">
+                <span>BUILD PRO / 2026</span>
+                <span>АРХИТЕКТУРА НОВОГО ВРЕМЕНИ</span>
+            </div>
+            <h1>
+                Пространство,<br>
+                в котором<br>
+                хочется жить.
+            </h1>
+            <p class="hero=description">
+                Создам современные пространства, объединяя архитектуру, качество и внимание к каждой детали.
+            </p>
             <a href="#projects" class="main-btn">
-                Наши проекты
+                Смотреть проекты<span>&#8599;</span>
             </a>
         </div>
         <div class="hero-image"></div>
     </section>
     <section class="services" id="services">
-        <p class="subtitle">ЧТО МЫ ДЕЛАЕМ</p>
-        <h2>Наши услуги</h2>
+        <div class="section-heading">
+            <p class="subtitle">НАПРАВЛЕНИЯ РАБОТЫ</p>
+            <h2>Создам больше,<br>чем просто здания.</h2>
+        </div>
         <div class="services-list">
             <div class="service-card">
+                <span class="services-number">01</span>
                 <h3>Строительство</h3>
-                <p>Возведение современных домов и зданий.</p>
+                <p>Создаём пространства, в которых продумана каждая деталь.</p>
+                <span class="service-arrow">&#8599;</span>
             </div>
             <div class="service-card">
-                <h3>Ремонт</h3>
-                <p>Комплексный ремонт жилых помещений.</p>
+                <span class="services-number">02</span>
+                <h3>Архитектура</h3>
+                <p>Объединяем эстетику, функциональность и современные решения.</p>
+                <span class="service-arrow">&#8599;</span>
             </div>
             <div class="service-card">
-                <h3>Отделка</h3>
-                <p>Качественная внутренняя и внешняя отделка.</p>
+                <span class="service-number">03</span>
+                <h3>Ремонт и отделка</h3>
+                <p>Преображаем пространства с вниманием к материалам и качеству.</p>
+                <span class="service-arrow">&#8599;</span>
             </div>
         </div>
     </section>
     <section class="projects" id="projects">
-        <p class="subtitle">НАШИ РАБОТЫ</p>
-        <h2>Реализованные проекты</h2>
-        <div class="projects-list">
+        <div class="section-heading">
+            <p class="subtitle">ИЗБРАННЫЕ РАБОТЫ</p>
+            <h2>Пространства,<br>которые вдохновляют.</h2>
+        </div>
+        <div class="project-list">
             <div class="project-card">
                 <div class="project-image project-one"></div>
-                <p>Архитектура и строительство.</p>
+                <div class="project-info">
+                    <span>01 / ЧАСТНАЯ АРХИТЕКТУРА</span>
+                    <h3>Современная резиденция</h3>
+                    <p>Архитектура и строительство загородного дома.</p>
+                </div>
             </div>
             <div class="project-card">
                 <div class="project-image project-two"></div>
-                <h3>Жилой комплекс</h3>
-                <p>Современное городское пространство.</p>
+                <div class="project-info">
+                    <span>02 / КОММЕРЧЕСКАЯ НЕДВИЖИМОСТЬ</span>
+                    <h3>Городские пространства</h3>
+                    <p>Создание современного архитектурной среды.</p>
+                </div>
             </div>
         </div>
     </section>
     <section class="about" id="about">
-        <h2>Надёжность в каждом проекте</h2>
-        <p>Мы объединяем современные технологии, продуманные решения и внимание к деталям.</p>
+        <div class="about-content">
+            <p class="subtitle">ПОЧЕМУ BUILD PRO</p>
+            <h2>Надежность<br>в каждой детали.</h2>
+            <p class="about-description">
+                Мы объединяем современные технологии, продуманные архитектурные решения и внимание к качеству на каждом этапе.
+            </p>
+        </div>
+        <div class="about-features">
+            <div class="feature">
+                <span>01</span>
+                <h3>Продуманный подход</h3>
+                <p>Каждый проект начинается с понимания ваших задач.</p>
+            </div>
+            <div class="feature">
+                <span>02</span>
+                <h3>Качество решений</h3>
+                <p>Внимание к материалам, деталям и результату.</p>
+            </div>
+            <div class="feature">
+                <span>03</span>
+                <h3>Комплексная работа</h3>
+                <p>От идеи и проектирования до реализации.</p>
+            </div>
+        </div>
     </section>
     <section class="contacts" id="contacts">
-        <h2>Обсудим ваш проект?</h2>
-        <p>Расскажите нам о своей идее.</p>
-        <button class="main-btn">Оставьте заявку</button>
+        <p class="subtitle">ЕСТЬ ИДЕЯ?</p>
+        <h2>
+            Давайте создадим<br>что-то особенное.
+        </h2>
+        <p>
+            Расскажите нам о своём проекте - обсудим возможности его реализации.
+        </p>
+        <button class="main-btn">
+            Обсудить проект <span>&#8599;</span>
+        </button>
     </section>
     <div class="modal" id="contactModal">
         <div class="modal-content">
@@ -82,8 +147,20 @@
             </form>
         </div>
     </div>
-    <footer>
-        BUILDPRO &copy; 2026
+    <footer class="footer">
+        <div class="footer-top">
+            <a href="#" class="footer-logo">
+                BUILD<span>PRO.</span>
+            </a>
+            <p>Архитектура. Строительство. Дизайн.</p>
+            <a href="#contacts" class="footer-link">
+                Обсудить проект &#8599;
+            </a>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; BUILD PRO 2026</span>
+            <span>Создаём пространство для жизни.</span>
+        </div>
     </footer>
     <script src="script.js"></script>
 </body>
