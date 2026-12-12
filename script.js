@@ -21,3 +21,22 @@ contactForm.addEventListener("submit", (event) => {
     contactForm.reset();
     modal.style.display="none";
 })
+const animatedElements = document.querySelectorAll(
+    ".section-heading, .service-card, .project-card, .about, .contacts"
+);
+animatedElements.forEach(element => {
+    element.classList.add("reveal");
+});
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.15
+});
+animatedElements.forEach(element => {
+    observer.observe(element);
+});
